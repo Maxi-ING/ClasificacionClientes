@@ -1,4 +1,4 @@
-# Segmentación de clientes con Python
+# Segmentación de clientes
 
 **El 34,0 % de los clientes concentra el 82,1 % de las ventas brutas.** Su recompra en los
 90 días posteriores fue del 77,7 %, frente al 35,0 % del grupo de menor actividad. Estos
